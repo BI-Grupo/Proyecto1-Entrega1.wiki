@@ -28,5 +28,9 @@ Se presentaron los resultados del análisis, destacando cómo estos contribuyen 
 ## Sección 5: Mapa de Actores 
 Se identificó una organización que puede beneficiarse del modelo analítico desarrollado. Se describieron los diferentes tipos de actores relacionados (como clientes, financiadores y asociados) y se discutieron los beneficios y riesgos asociados para cada tipo de actor.
 
+[Lo puedes encontrar a continuación ](https://github.com/BI-Grupo/Proyecto1-Entrega1/blob/main/docs/Informe_Etapa1.pdf)
+
 ## Sección 6: Trabajo en Equipo
 Se documentaron los roles y tareas realizadas por cada miembro del grupo, el tiempo invertido en cada tarea y los retos enfrentados. Se reflexionó sobre la distribución de puntos y se identificaron áreas de mejora para futuras entregas del proyecto.
+
+[Lo puedes encontrar a continuación ](https://github.com/BI-Grupo/Proyecto1-Entrega1/blob/main/docs/Informe_Etapa1.pdf)
