@@ -2,6 +2,8 @@
 
 En esta sección, se realizó un análisis detallado del problema y su relevancia para el negocio. Se completó una tabla que describe el problema identificado, los objetivos de negocio, la organización beneficiada y el impacto esperado en Colombia. Además, se definió el enfoque analítico, especificando la categoría de análisis utilizada (como descriptivo o predictivo), el tipo de aprendizaje implementado y las técnicas y algoritmos seleccionados.
 
+[Lo puedes encontrar a continuación ](https://github.com/BI-Grupo/Proyecto1-Entrega1/blob/main/docs/Informe_Etapa1.pdf)
+
 ## Sección 2: Entendimiento y Preparación de los Datos 
 Se llevó a cabo un exhaustivo perfilamiento y análisis de la calidad de los datos disponibles. Se detalló el tratamiento necesario, incluyendo las transformaciones y preparaciones realizadas para alinear los datos con las técnicas de análisis seleccionadas. Este proceso garantizó que los datos estuvieran listos para el modelado.
 
