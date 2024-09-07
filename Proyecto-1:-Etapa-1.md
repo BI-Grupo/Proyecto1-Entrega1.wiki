@@ -5,6 +5,8 @@ En esta sección, se realizó un análisis detallado del problema y su relevanci
 ## Sección 2: Entendimiento y Preparación de los Datos 
 Se llevó a cabo un exhaustivo perfilamiento y análisis de la calidad de los datos disponibles. Se detalló el tratamiento necesario, incluyendo las transformaciones y preparaciones realizadas para alinear los datos con las técnicas de análisis seleccionadas. Este proceso garantizó que los datos estuvieran listos para el modelado.
 
+[Lo puedes encontrar a continuación ](https://github.com/BI-Grupo/Proyecto1-Entrega1/blob/main/proceso.ipynb)
+
 ## Sección 3: Modelado y Evaluación
 Para abordar la tarea de aprendizaje automático, se aplicaron tres algoritmos de clasificación ampliamente utilizados, cada uno con sus propias características y ventajas. Estos algoritmos fueron seleccionados por su capacidad para manejar diferentes aspectos de los datos y proporcionar una perspectiva variada sobre el problema en cuestión.
 
