@@ -1,4 +1,4 @@
-[A](Proyecto-1:-Etapa-1)# Proyecto 1. Análisis de Datos Ciudadanos para el Cumplimiento de ODS
+# Proyecto 1. Análisis de Datos Ciudadanos para el Cumplimiento de ODS
 
 ## Integrantes:
 **Estudiante 1:** Samuel Hernandez Diaz - 202213772
