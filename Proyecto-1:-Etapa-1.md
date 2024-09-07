@@ -17,3 +17,6 @@ Para abordar la tarea de aprendizaje automático, se aplicaron tres algoritmos d
 * K-Nearest Neighbors (KNN): Este algoritmo clasifica los datos según la proximidad a otros datos similares. Es flexible y adapta bien a diferentes tipos de datos, ofreciendo una forma sencilla de identificar patrones basados en la similitud con los datos cercanos.
 
 [Lo puedes encontrar a continuación ](https://github.com/BI-Grupo/Proyecto1-Entrega1/blob/main/proceso.ipynb)
+
+## Sección 4: Resultados 
+Se presentaron los resultados del análisis, destacando cómo estos contribuyen a la comprensión del problema y a los objetivos de negocio. Se incluyó un análisis de las palabras para relacionar las opiniones con los ODS y se propusieron estrategias basadas en los resultados. También se proporcionaron los datos de prueba en formato Excel, con etiquetas asignadas por el modelo, y se publicó un video explicativo sobre el proyecto.
