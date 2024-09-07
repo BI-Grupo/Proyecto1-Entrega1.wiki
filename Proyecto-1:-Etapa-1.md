@@ -16,3 +16,4 @@ Para abordar la tarea de aprendizaje automático, se aplicaron tres algoritmos d
 
 * K-Nearest Neighbors (KNN): Este algoritmo clasifica los datos según la proximidad a otros datos similares. Es flexible y adapta bien a diferentes tipos de datos, ofreciendo una forma sencilla de identificar patrones basados en la similitud con los datos cercanos.
 
+[Lo puedes encontrar a continuación ](https://github.com/BI-Grupo/Proyecto1-Entrega1/blob/main/proceso.ipynb)
