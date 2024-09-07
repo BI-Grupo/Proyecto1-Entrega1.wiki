@@ -7,4 +7,4 @@
 
 **Estudiante 3:** Laura Julieth Carretero Serrano - 202214922
 
-## Etapa 1 (https://github.com/BI-Grupo/Proyecto1-Entrega1/wiki/Proyecto-1:-Etapa-1)
+[Etapa 1](https://github.com/BI-Grupo/Proyecto1-Entrega1/wiki/Proyecto-1:-Etapa-1)
