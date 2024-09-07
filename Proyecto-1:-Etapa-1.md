@@ -1,11 +1,11 @@
-# Sección 1: Entendimiento del Negocio y Enfoque Analítico
+## Sección 1: Entendimiento del Negocio y Enfoque Analítico
 
 En esta sección, se realizó un análisis detallado del problema y su relevancia para el negocio. Se completó una tabla que describe el problema identificado, los objetivos de negocio, la organización beneficiada y el impacto esperado en Colombia. Además, se definió el enfoque analítico, especificando la categoría de análisis utilizada (como descriptivo o predictivo), el tipo de aprendizaje implementado y las técnicas y algoritmos seleccionados.
 
-# Sección 2: Entendimiento y Preparación de los Datos 
+## Sección 2: Entendimiento y Preparación de los Datos 
 Se llevó a cabo un exhaustivo perfilamiento y análisis de la calidad de los datos disponibles. Se detalló el tratamiento necesario, incluyendo las transformaciones y preparaciones realizadas para alinear los datos con las técnicas de análisis seleccionadas. Este proceso garantizó que los datos estuvieran listos para el modelado.
 
-# Sección 3: Modelado y Evaluación
+## Sección 3: Modelado y Evaluación
 Para abordar la tarea de aprendizaje automático, se aplicaron tres algoritmos de clasificación ampliamente utilizados, cada uno con sus propias características y ventajas. Estos algoritmos fueron seleccionados por su capacidad para manejar diferentes aspectos de los datos y proporcionar una perspectiva variada sobre el problema en cuestión.
 
 * Decision Tree Classifier: Este algoritmo es fácil de implementar y de entender. Genera un modelo en forma de árbol que muestra claramente las decisiones y reglas utilizadas para clasificar los datos, lo que facilita la interpretación de los resultados y las decisiones del modelo.
