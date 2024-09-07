@@ -24,3 +24,9 @@ Para abordar la tarea de aprendizaje automático, se aplicaron tres algoritmos d
 Se presentaron los resultados del análisis, destacando cómo estos contribuyen a la comprensión del problema y a los objetivos de negocio. Se incluyó un análisis de las palabras para relacionar las opiniones con los ODS y se propusieron estrategias basadas en los resultados. También se proporcionaron los datos de prueba en formato Excel, con etiquetas asignadas por el modelo, y se publicó un video explicativo sobre el proyecto.
 
 [Lo puedes encontrar a continuación ](https://github.com/BI-Grupo/Proyecto1-Entrega1/blob/main/proceso.ipynb)
+
+## Sección 5: Mapa de Actores 
+Se identificó una organización que puede beneficiarse del modelo analítico desarrollado. Se describieron los diferentes tipos de actores relacionados (como clientes, financiadores y asociados) y se discutieron los beneficios y riesgos asociados para cada tipo de actor.
+
+## Sección 6: Trabajo en Equipo
+Se documentaron los roles y tareas realizadas por cada miembro del grupo, el tiempo invertido en cada tarea y los retos enfrentados. Se reflexionó sobre la distribución de puntos y se identificaron áreas de mejora para futuras entregas del proyecto.
