@@ -6,3 +6,7 @@
 **Estudiante 2:** Juan David Rios Nisperuza - 202215787
 
 **Estudiante 3:** Laura Julieth Carretero Serrano - 202214922
+
+## Etapa 1
+
+## Etapa 2
