@@ -1,6 +1,8 @@
 ## Objetivos
 El proyecto busca automatizar un proceso replicable para aplicar la metodología de analítica de textos en la construcción de modelos analíticos. Además, se pretende desarrollar una aplicación que utilice un modelo analítico basado en aprendizaje automático, de interés para organizaciones, empresas o instituciones, beneficiando específicamente a un rol existente en ellas.
 
+[Click aqui para ver la documentación](https://github.com/BI-Grupo/Proyecto1-Entrega1/blob/main/docs/Informe_Etapa2.pdf)
+
 ## Sección 1: Proceso de automatización
 Se implementa un sistema que permite a los usuarios cargar archivos de texto en español para predecir su pertenencia a un Objetivo de Desarrollo Sostenible (ODS). Los textos se procesan mediante un modelo de clasificación entrenado, que devuelve las predicciones junto con las probabilidades asociadas. Esto proporciona una comprensión más clara de la confiabilidad de los resultados. El modelo se reentrena con nuevos registros, asegurando su adaptación continua sin perder el conocimiento anterior. Se utiliza el algoritmo Random Forest Classifier, entrenado con textos en español, mediante técnicas de limpieza y vectorización para facilitar el aprendizaje de patrones relacionados con los ODS.
 
