@@ -2,6 +2,8 @@
 El proyecto busca automatizar un proceso replicable para aplicar la metodología de analítica de textos en la construcción de modelos analíticos. Además, se pretende desarrollar una aplicación que utilice un modelo analítico basado en aprendizaje automático, de interés para organizaciones, empresas o instituciones, beneficiando específicamente a un rol existente en ellas.
 
 [Click aqui para ver la documentación](https://github.com/BI-Grupo/Proyecto1-Entrega1/blob/main/docs/Informe_Etapa2.pdf)
+
+
 [Click para ver el proyecto](https://github.com/BI-Grupo/Proyecto1-Entrega1)
 
 ## Sección 1: Proceso de automatización
